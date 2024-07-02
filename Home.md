@@ -22,3 +22,6 @@ Welcome to the gfc wiki!
 * https://docs.github.com/en
 * https://skills.github.com/
 * https://github.com/git-guides
+
+### exampro: GitHub Foundations
+[exampro: GitHub Foundations](https://www.exampro.co/github-foundations)
